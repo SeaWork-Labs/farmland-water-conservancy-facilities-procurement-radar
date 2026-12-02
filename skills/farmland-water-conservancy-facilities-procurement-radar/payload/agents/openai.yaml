@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "农田水利设施招投标商机雷达"
+display_name_en: "Farmland Water Conservancy Facilities Procurement Radar"
+short_description: "查询农田灌排、渠系管网、机井泵站及节水灌溉设施商机"
+description: "查询农田水利设施招采线索，按农业灌溉排水场景和实质设施范围区分主体施工、待核验候选、设备服务与普通河湖治理、城乡供水、市政排水及孤立单品噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $farmland-water-conservancy-facilities-procurement-radar 查询农田水利设施商机，并保留灌排面积、水源、渠管井站、设备参数、金额及验收范围的核验状态。"
+examples_zh:
+  - "查全国近30天农田水利设施项目，先看第1页。"
+  - "查山东农田灌溉、机井泵站和渠系改造施工商机。"
+  - "分析近6个月农田节水灌溉中标线索，说明面积、设施和金额口径。"
+examples_en:
+  - "Find nationwide farmland water-conservancy facility opportunities from the past 30 days, starting with page one."
+  - "Find farmland irrigation, well, pump-station and canal rehabilitation opportunities in Shandong."
+  - "Analyze six months of farmland water-saving irrigation awards and state area, facility and amount bases."
+interface:
+  display_name: "农田水利设施招投标商机雷达"
+  short_description: "查询农田灌排、渠系管网、机井泵站及节水灌溉设施商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $farmland-water-conservancy-facilities-procurement-radar 查询农田水利设施商机。"
